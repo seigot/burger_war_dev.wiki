@@ -1,5 +1,27 @@
 Welcome to the seigot/burger_war_dev wiki!
 
+自由に編集して下さい
+
+# 主要なリンク
+
+- Docker環境構築手順(自作版): [README](https://github.com/seigot/burger_war_dev/blob/main/docker/mydocker/ubuntu/README.md) <br>
+- テスト結果: [https://github.com/seigot/burger_war_autotest](https://github.com/seigot/burger_war_autotest)
+
+
+# 環境構築
+
+[公式の環境構築手順](https://github.com/p-robotics-hub/burger_war_kit/blob/main/README.md)に加えて、おそらく以下を使っていく
+
 ```
-test
+# package
+sudo apt-get install ros-melodic-dwa-local-planner
+sudo apt-get install ros-melodic-global-planner
+sudo apt install -y libarmadillo-dev libarmadillo8  # necessary to install obstacle_detector
+
+# obstacle detector
+cd $HOME/catkin_ws/src
+git clone https://github.com/tysik/obstacle_detector.git
+cd $HOME/catkin_ws
+catkin build
+source ~/catkin_ws/devel/setup.bash
 ```
