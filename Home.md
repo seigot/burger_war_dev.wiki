@@ -25,3 +25,10 @@ cd $HOME/catkin_ws
 catkin build
 source ~/catkin_ws/devel/setup.bash
 ```
+
+# 直近やること
+- 環境構築
+- 前回コードの移植
+- 弱点対策
+- チーム名決め
+(自由に更新下さい!)
