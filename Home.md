@@ -32,3 +32,7 @@ source ~/catkin_ws/devel/setup.bash
 - 弱点対策
 - チーム名決め
 (自由に更新下さい!)
+
+# Finally
+
+enjoy!
