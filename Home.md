@@ -8,6 +8,9 @@ Welcome to the seigot/burger_war_dev wiki!
 - テスト結果: [https://github.com/seigot/burger_war_autotest](https://github.com/seigot/burger_war_autotest)
 - Slack: [招待URL(1ヵ月有効、リンク切れてたら連絡ください)](https://join.slack.com/t/2020airace/shared_invite/zt-lo0k59kk-ImSAsIOokzaEoyV5n~Yypw)
 
+- seigot/burger_war_devの方: [こちら、メインプログラムが入っている](https://github.com/seigot/burger_war_dev)
+- seigot/burger_war_kitの方: [こちら、autotest等のプログラムが入っている](https://github.com/seigot/burger_war_kit)
+
 # 環境構築
 
 [公式の環境構築手順](https://github.com/p-robotics-hub/burger_war_kit/blob/main/README.md)に加えて、おそらく以下を使っていく
