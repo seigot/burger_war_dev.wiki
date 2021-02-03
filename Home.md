@@ -6,7 +6,7 @@ Welcome to the seigot/burger_war_dev wiki!
 
 - Docker環境構築手順(自作版): [README](https://github.com/seigot/burger_war_dev/blob/main/docker/mydocker/ubuntu/README.md) <br>
 - テスト結果: [https://github.com/seigot/burger_war_autotest](https://github.com/seigot/burger_war_autotest)
-
+- Slack: [招待URL(1ヵ月有効、リンク切れてたら連絡ください)](https://join.slack.com/t/2020airace/shared_invite/zt-lo0k59kk-ImSAsIOokzaEoyV5n~Yypw)
 
 # 環境構築
 
