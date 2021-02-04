@@ -4,12 +4,12 @@ Welcome to the seigot/burger_war_dev wiki!
 
 # 主要なリンク
 
-- Docker環境構築手順(自作版): [README](https://github.com/seigot/burger_war_dev/blob/main/docker/mydocker/ubuntu/README.md) <br>
-- テスト結果: [https://github.com/seigot/burger_war_autotest](https://github.com/seigot/burger_war_autotest)
-- Slack: [招待URL(1ヵ月有効、リンク切れてたら連絡ください)](https://join.slack.com/t/2020airace/shared_invite/zt-lo0k59kk-ImSAsIOokzaEoyV5n~Yypw)
-
-- seigot/burger_war_devの方: [こちら、メインプログラムが入っている](https://github.com/seigot/burger_war_dev)
-- seigot/burger_war_kitの方: [こちら、autotest等のプログラムが入っている](https://github.com/seigot/burger_war_kit)
+- 自作Docker環境の構築手順: [README](https://github.com/seigot/burger_war_dev/blob/main/docker/mydocker/ubuntu/README.md) <br>
+- 自作autotestの結果: [https://github.com/seigot/burger_war_autotest](https://github.com/seigot/burger_war_autotest)
+- 自作Slack: [招待URL(1ヵ月有効、リンク切れてたら連絡ください)](https://join.slack.com/t/2020airace/shared_invite/zt-lo0k59kk-ImSAsIOokzaEoyV5n~Yypw)
+- 前回大会のseigot/burger_warリポジトリ: [こちら](https://github.com/seigot/burger_war)
+- 今回大会のseigot/burger_war_devの方: [こちら、メインプログラムが入っている](https://github.com/seigot/burger_war_dev)
+- 今回大会のseigot/burger_war_kitの方: [こちら、autotest等のプログラムが入っている](https://github.com/seigot/burger_war_kit)
 
 # 環境構築
 
@@ -30,7 +30,7 @@ source ~/catkin_ws/devel/setup.bash
 ```
 
 # 直近やること
-- 環境構築
+- 環境構築　　Docker/Host環境でとりあえず動かす。★やっているところ
 - 前回コードの移植
 - 弱点対策
 - チーム名決め
