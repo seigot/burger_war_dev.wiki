@@ -13,20 +13,65 @@ Welcome to the seigot/burger_war_dev wiki!
 
 # 環境構築
 
-[公式の環境構築手順](https://github.com/p-robotics-hub/burger_war_kit/blob/main/README.md)に加えて、おそらく以下を使っていく
+[公式の環境構築手順](https://github.com/p-robotics-hub/burger_war_kit/blob/main/README.md)に加えて、以下を準備する。
 
 ```
 # package
-sudo apt-get install ros-melodic-dwa-local-planner
-sudo apt-get install ros-melodic-global-planner
+sudo apt-get install -y ros-melodic-dwa-local-planner
+sudo apt-get install -y ros-melodic-global-planner
 sudo apt install -y libarmadillo-dev libarmadillo8  # necessary to install obstacle_detector
 
 # obstacle detector
-cd $HOME/catkin_ws/src
+cd ~/catkin_ws/src
 git clone https://github.com/tysik/obstacle_detector.git
+
+# 本リポジトリの取得
+cd ~/catkin_ws/src
+git clone https://github.com/seigot/burger_war_dev
+git clone https://github.com/seigot/burger_war_kit
+
+# catkin build
 cd $HOME/catkin_ws
 catkin build
 source ~/catkin_ws/devel/setup.bash
+```
+
+# 動作確認
+
+### 手動実行する場合
+
+シミュレータ＋審判起動
+
+```
+cd ~/catkin_ws/src/burger_war_kit
+bash scripts/sim_with_judge.sh
+```
+
+試合開始する
+
+```
+cd ~/catkin_ws/src/burger_war_kit
+bash scripts/start.sh
+```
+
+3分後、停止する
+
+```
+cd ~/catkin_ws/src/burger_war_kit
+bash scripts/stop.sh
+```
+
+### `autotest.sh`で自動実行する場合
+
+```
+cd ~/catkin_ws/src/burger_war_kit
+bash autotest/autotest.sh
+```
+
+`result.log`に`autotest.sh`の試合結果を出力しています。
+
+```
+tail -f autotest/result.log
 ```
 
 # 直近やること
