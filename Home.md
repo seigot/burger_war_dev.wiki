@@ -13,7 +13,8 @@ Welcome to the seigot/burger_war_dev wiki!
 
 # 環境構築
 
-[公式の環境構築手順](https://github.com/p-robotics-hub/burger_war_kit/blob/main/README.md)に加えて、以下を準備する。
+[公式の環境構築手順](https://github.com/p-robotics-hub/burger_war_kit/blob/main/README.md)に加えて、以下を準備する。 <br>
+[自作Docker環境](https://github.com/seigot/burger_war_dev/blob/main/docker/mydocker/ubuntu/README.md)に以下を準備済み環境の使い方を記載（Linux/Macで実績あり） <br>
 
 ```
 # package
