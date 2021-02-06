@@ -80,9 +80,10 @@ tail -f autotest/result.log
 - 評価環境　 　 　 　 ★[こちら](https://github.com/seigot/burger_war_autotest)に評価結果をのせます
 - 前回コードの移植　 ★未..
 - 設計まとめ　　　　 ★[こちら](https://github.com/seigot/burger_war_dev/wiki/設計)にまとめ中..
-- 走行ルートチューニング？　 ★要る？
+- 走行ルートチューニング　　 ★要る？
 - 落とし穴対策　　　　　　　 ★要る？
 - 弱点対策　　　　　★未..  弱点を見付けるところから
+- 解析効率化　　　　★未..
 - チーム名決め　　　 ★未..  ネタ探し中
 <br>
 (自由に更新下さい!)
