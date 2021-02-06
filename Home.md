@@ -77,6 +77,7 @@ tail -f autotest/result.log
 
 # 直近やること
 - 環境構築　　　　　　Docker/Host環境でとりあえず動かす。★やってるところ
+- 評価環境         ★[こちら](https://github.com/seigot/burger_war_autotest)に評価結果をのせます
 - 前回コードの移植　 ★未..
 - 設計まとめ　　　　 ★[こちら](https://github.com/seigot/burger_war_dev/wiki/設計)にまとめ中..
 - 弱点対策　　　　　★未..  弱点を見付けるところから
