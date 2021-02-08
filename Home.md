@@ -37,6 +37,14 @@ catkin build
 source ~/catkin_ws/devel/setup.bash
 ```
 
+debug用
+
+```
+# 動画captureツール
+sudo apt-get install -y recordmydesktop gtk-recordmydesktop
+sudo apt-get install -y ffmpeg
+```
+
 # 動作確認
 
 ### 手動実行する場合
@@ -69,7 +77,7 @@ cd ~/catkin_ws/src/burger_war_kit
 bash autotest/autotest.sh
 ```
 
-`result.log`に`autotest.sh`の試合結果を出力しています。
+`result.log`に`autotest.sh`の試合結果を出力します。
 
 ```
 tail -f autotest/result.log
