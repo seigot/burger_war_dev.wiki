@@ -44,6 +44,11 @@ debug用
 # 動画captureツール
 sudo apt-get install -y recordmydesktop gtk-recordmydesktop
 sudo apt-get install -y ffmpeg
+
+# capture start/stop
+cd cd ~/catkin_ws/src/burger_war_kit
+bash scripts/capture.sh -m "start"  # start
+bash scripts/capture.sh -m "stop"   # stop
 ```
 
 # 動作確認
