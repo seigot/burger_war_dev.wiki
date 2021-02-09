@@ -8,6 +8,7 @@ Welcome to the seigot/burger_war_dev wiki!
 - 自作autotestの結果: [https://github.com/seigot/burger_war_autotest](https://github.com/seigot/burger_war_autotest)
 - 自作Slack: [招待URL(1ヵ月有効、リンク切れてたら連絡ください)](https://join.slack.com/t/2020airace/shared_invite/zt-lo0k59kk-ImSAsIOokzaEoyV5n~Yypw)
 - 前回大会のseigot/burger_warリポジトリ: [こちら](https://github.com/seigot/burger_war)
+- 前回大会の実行環境：[こちら](https://github.com/seigot/burger_war_docker_trial)
 - 今回大会のseigot/burger_war_devの方: [こちら、メインプログラムが入っている](https://github.com/seigot/burger_war_dev)
 - 今回大会のseigot/burger_war_kitの方: [こちら、autotest等のプログラムが入っている](https://github.com/seigot/burger_war_kit)
 
