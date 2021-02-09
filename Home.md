@@ -111,9 +111,11 @@ plannerのモデル予測制御採用<br>
 >IMU<br>
 >ロータリーエンコーダー<br>
 >（後は審判のstateトピック）<br>
+- 発展課題
+build pipeline<br>
+勝率80%以上でないとpushを許可しないチェック<br>
 <br>
 (自由に更新下さい!)<br>
-
 # Finally
 
 enjoy!
