@@ -48,7 +48,7 @@ sudo apt-get install -y ffmpeg
 # capture start/stop
 cd ~/catkin_ws/src/burger_war_kit
 bash scripts/capture.sh -m "start"  # start
-bash scripts/capture.sh -m "stop"   # stop
+bash scripts/capture.sh -m "stop"   # stop (デフォルトだと`capture.mp4`というファイルができる。-nでファイル名の指定が可能）
 ```
 
 # 動作確認
