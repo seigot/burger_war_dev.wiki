@@ -22,6 +22,9 @@ Welcome to the seigot/burger_war_dev wiki!
 sudo apt-get install -y ros-melodic-dwa-local-planner
 sudo apt-get install -y ros-melodic-global-planner
 sudo apt install -y libarmadillo-dev libarmadillo8  # necessary to install obstacle_detector
+sudo apt-get install ros-melodic-rviz
+sudo apt-get install ros-melodic-costmap-converter
+sudo apt-get install ros-melodic-mbf-costmap-core
 
 # obstacle detector
 cd ~/catkin_ws/src
