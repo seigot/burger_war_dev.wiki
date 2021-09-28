@@ -1,6 +1,9 @@
 Welcome to the seigot/burger_war_dev wiki!
 自由に編集して下さい
 
+# ルールブック
+[https://github.com/seigot/burger_war_kit/blob/main/rulebook.md](https://github.com/seigot/burger_war_kit/blob/main/rulebook.md)
+
 # 環境構築
 ## step1. 公式の環境構築手順
 1.〜5. 及び サンプルの実行を実施<br>
