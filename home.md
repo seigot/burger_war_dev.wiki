@@ -3,7 +3,7 @@ Welcome to the seigot/burger_war_dev wiki!
 
 # 環境構築
 ## step1. 公式の環境構築手順
-1.〜5. 及び 動作確認を実施<br>
+1.〜5. 及び サンプルの実行を実施<br>
 [公式の環境構築手順](https://github.com/p-robotics-hub/burger_war_kit/blob/main/README.md)
 
 ## step2. seigot/burger_war_kit, burger_war_devを動かすための追加手順
