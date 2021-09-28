@@ -2,7 +2,7 @@ Welcome to the seigot/burger_war_dev wiki!
 
 自由に編集して下さい
 
-# 主要なリンク
+# リンク集
 
 - 自作Slack: [招待URL(1ヵ月有効、リンク切れてたら連絡ください)](https://join.slack.com/t/2020airace/shared_invite/zt-lo0k59kk-ImSAsIOokzaEoyV5n~Yypw)
 - 前回大会のseigot/burger_warリポジトリ: [こちら](https://github.com/seigot/burger_war)
@@ -14,32 +14,50 @@ Welcome to the seigot/burger_war_dev wiki!
 
 # 環境構築
 
-[公式の環境構築手順](https://github.com/p-robotics-hub/burger_war_kit/blob/main/README.md)に加えて、以下を準備する。 <br>
-[自作Docker環境](https://github.com/seigot/burger_war_dev/blob/main/docker/mydocker/ubuntu/README.md)に以下を準備済み環境の使い方を記載（Linux/Macで実績あり） <br>
+[公式の環境構築手順](https://github.com/p-robotics-hub/burger_war_kit/blob/main/README.md)に加えて、以下を実施する。 <br>
 
 ```
-# package
+# package追加
 sudo apt-get install -y ros-melodic-dwa-local-planner
 sudo apt-get install -y ros-melodic-global-planner
+sudo apt-get install -y ros-melodic-rviz
+sudo apt-get install -y ros-melodic-costmap-converter
+sudo apt-get install -y ros-melodic-mbf-costmap-core
 sudo apt install -y libarmadillo-dev libarmadillo8  # necessary to install obstacle_detector
-sudo apt-get install ros-melodic-rviz
-sudo apt-get install ros-melodic-costmap-converter
-sudo apt-get install ros-melodic-mbf-costmap-core
 
-# obstacle detector
+# obstacle detectorの取得
 cd ~/catkin_ws/src
 git clone https://github.com/tysik/obstacle_detector.git
 
 # 本リポジトリの取得
 cd ~/catkin_ws/src
-git clone https://github.com/seigot/burger_war_dev
-git clone https://github.com/seigot/burger_war_kit
+mv burger_war_dev ~/tmp/.  # 過去のリポジトリを移動
+mv burger_war_kit ~/tmp/.  # 過去のリポジトリを移動
+git clone https://github.com/seigot/burger_war_dev   # 任意のリポジトリを追加（★ここは必要に応じて自分のリポジトリに変更する）
+git clone https://github.com/seigot/burger_war_kit   # 任意のリポジトリを追加 
 
 # catkin build
 cd $HOME/catkin_ws
 catkin build
 source ~/catkin_ws/devel/setup.bash
+
+# catkin buildでエラーが出た場合は、エラーに応じた解決が必要
+# catkin buildの結果、successと表示されればOK
+
+# 動作確認、ターミナルを２つ開く
+## 1つ目のターミナルから実行
+cd ~/catkin_ws/src/burger_war_kit
+bash scripts/sim_with_judge.sh
+## 1つ目のターミナルから実行
+cd ~/catkin_ws/src/burger_war_kit
+bash scripts/start.sh
+
+## ロボットが動けばOK
+## 「★ここは必要に応じて自分のリポジトリに変更する」
 ```
+
+尚、上記を実施した際のDocker環境について、
+[自作Docker環境](https://github.com/seigot/burger_war_dev/blob/main/docker/mydocker/ubuntu/README.md)に使い方を記載（Linux/Macで実績あり） <br>
 
 debug用
 
