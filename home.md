@@ -1,6 +1,7 @@
 Welcome to the seigot/burger_war_dev wiki!
 自由に編集して下さい
 
+# 環境構築
 ## step1. 公式の環境構築手順
 [公式の環境構築手順](https://github.com/p-robotics-hub/burger_war_kit/blob/main/README.md)
 
