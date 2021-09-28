@@ -20,6 +20,7 @@ sudo apt-get install -y ros-melodic-global-planner
 sudo apt-get install -y ros-melodic-rviz
 sudo apt-get install -y ros-melodic-costmap-converter
 sudo apt-get install -y ros-melodic-mbf-costmap-core
+sudo apt install -y ros-melodic-teb-local-planner
 sudo apt install -y libarmadillo-dev libarmadillo8  # necessary to install obstacle_detector
 
 # obstacle detectorの取得
