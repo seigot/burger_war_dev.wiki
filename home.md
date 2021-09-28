@@ -81,6 +81,18 @@ bash scripts/start.sh
 
 尚、上記を実施済のDocker環境については[自作Docker環境](https://github.com/seigot/burger_war_dev/blob/main/docker/mydocker/ubuntu/README.md)に使い方を記載（Linux/Macで実績あり） <br>
 
+### 敵
+
+```
+bash scripts/start.sh -l 1   # level1
+bash scripts/start.sh -l 2   # level2
+bash scripts/start.sh -l 3   # level3
+bash scripts/start.sh -l 7   # 強い敵1
+bash scripts/start.sh -l 5   # 強い敵2
+bash scripts/start.sh -l 11  # 強い敵3
+bash scripts/start.sh -l 9   # 強い敵4
+```
+
 # 以下はdebug用
 
 ```
