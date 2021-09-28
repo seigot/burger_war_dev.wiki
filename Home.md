@@ -2,16 +2,6 @@ Welcome to the seigot/burger_war_dev wiki!
 
 自由に編集して下さい
 
-# リンク集
-
-- 自作Slack: [招待URL(1ヵ月有効、リンク切れてたら連絡ください)](https://join.slack.com/t/2020airace/shared_invite/zt-lo0k59kk-ImSAsIOokzaEoyV5n~Yypw)
-- 前回大会のseigot/burger_warリポジトリ: [こちら](https://github.com/seigot/burger_war)
-- 前回大会の実行環境：[こちら](https://github.com/seigot/burger_war_docker_trial)
-- 今回大会のseigot/burger_war_devの方: [こちら、メインプログラムが入っている](https://github.com/seigot/burger_war_dev)
-- 今回大会のseigot/burger_war_kitの方: [こちら、autotest等のプログラムが入っている](https://github.com/seigot/burger_war_kit)
-- 今回大会の自作Docker環境の構築手順: [README](https://github.com/seigot/burger_war_dev/blob/main/docker/mydocker/ubuntu/README.md) <br>
-- 今回大会の自作autotest結果/解析ログ格納場所: [https://github.com/seigot/burger_war_autotest](https://github.com/seigot/burger_war_autotest)
-
 # 環境構築
 
 [公式の環境構築手順](https://github.com/p-robotics-hub/burger_war_kit/blob/main/README.md)に加えて、以下を実施する。 <br>
@@ -109,6 +99,16 @@ bash autotest/autotest.sh
 ```
 tail -f autotest/result.log
 ```
+
+# リンク集
+
+- 自作Slack: [招待URL(1ヵ月有効、リンク切れてたら連絡ください)](https://join.slack.com/t/2020airace/shared_invite/zt-lo0k59kk-ImSAsIOokzaEoyV5n~Yypw)
+- 前回大会のseigot/burger_warリポジトリ: [こちら](https://github.com/seigot/burger_war)
+- 前回大会の実行環境：[こちら](https://github.com/seigot/burger_war_docker_trial)
+- 今回大会のseigot/burger_war_devの方: [こちら、メインプログラムが入っている](https://github.com/seigot/burger_war_dev)
+- 今回大会のseigot/burger_war_kitの方: [こちら、autotest等のプログラムが入っている](https://github.com/seigot/burger_war_kit)
+- 今回大会の自作Docker環境の構築手順: [README](https://github.com/seigot/burger_war_dev/blob/main/docker/mydocker/ubuntu/README.md) <br>
+- 今回大会の自作autotest結果/解析ログ格納場所: [https://github.com/seigot/burger_war_autotest](https://github.com/seigot/burger_war_autotest)
 
 # 直近やること
 - 環境構築　　　　　　Docker/Host環境でとりあえず動かす。★やってるところ
