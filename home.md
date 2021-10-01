@@ -105,7 +105,7 @@ cd autotest
 bash autotest.sh
 ```
 
-実行ログは以下の通り確認することができる。
+実行の結果は以下の通り確認することができる。
 
 ```
 cd ~/catkin_ws/src/burger_war_kit
