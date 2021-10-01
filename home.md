@@ -94,6 +94,24 @@ bash scripts/start.sh -l 11  # 強い敵3
 bash scripts/start.sh -l 9   # 強い敵4
 ```
 
+# 自動実行
+
+毎回手動でスクリプトを実行するのは大変なので、自動実行スクリプトを作成しています。
+以下の通り実行すると用意している敵と自動で対戦します。
+
+```
+cd ~/catkin_ws/src/burger_war_kit
+cd autotest
+bash autotest.sh
+```
+
+実行ログは以下の通り確認することができる。
+
+```
+cd ~/catkin_ws/src/burger_war_kit
+tail -f autotest/result.log
+```
+
 # 以下はdebug用
 
 ```
