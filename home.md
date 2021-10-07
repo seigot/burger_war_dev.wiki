@@ -112,6 +112,15 @@ cd ~/catkin_ws/src/burger_war_kit
 tail -f autotest/result.log
 ```
 
+実行の結果ログには、1行毎に1回の対戦結果を出力している。
+対戦結果が多い場合は結果が見づらい事があるので、結果の統計値を出力できるようにしている。
+
+```
+cd ~/catkin_ws/src/burger_war_kit
+cd autotest
+python result_analyzer.py
+```
+
 # 以下はdebug用
 
 ```
