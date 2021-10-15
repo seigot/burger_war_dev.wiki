@@ -172,6 +172,12 @@ bash autotest/autotest.sh
 tail -f autotest/result.log
 ```
 
+`result_analyzer.py`で`autotest.sh`の結果を解析します。
+
+```
+python autotest/result_analyzer.py
+```
+
 # リンク集
 
 - 自作Slack: [招待URL(1ヵ月有効、リンク切れてたら連絡ください)](https://join.slack.com/t/2020airace/shared_invite/zt-lo0k59kk-ImSAsIOokzaEoyV5n~Yypw)
