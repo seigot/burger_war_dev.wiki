@@ -117,8 +117,7 @@ tail -f autotest/result.log
 
 ```
 cd ~/catkin_ws/src/burger_war_kit
-cd autotest
-python result_analyzer.py
+python autotest/result_analyzer.py
 ```
 
 # 以下はdebug用
@@ -170,12 +169,6 @@ bash autotest/autotest.sh
 
 ```
 tail -f autotest/result.log
-```
-
-`result_analyzer.py`で`autotest.sh`の結果を解析します。
-
-```
-python autotest/result_analyzer.py
 ```
 
 # リンク集
