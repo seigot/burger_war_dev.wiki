@@ -15,6 +15,7 @@ Welcome to the seigot/burger_war_dev wiki!
 
 ```
 # package追加
+sudo apt-get update -y
 sudo apt-get install -y ros-melodic-dwa-local-planner
 sudo apt-get install -y ros-melodic-global-planner
 sudo apt-get install -y ros-melodic-rviz
