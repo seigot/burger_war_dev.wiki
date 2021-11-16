@@ -28,4 +28,5 @@ patch -p1 < kit2.patch
 ```
 cd $HOME/catkin_ws/src/burger_war_dev/burger_war_dev/scripts
 python3 learning.py
+  --> 動きはじめる
 ```
