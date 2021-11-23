@@ -15,9 +15,10 @@ source ~/catkin_ws/devel/setup.bash
 # library install
 cd $HOME/catkin_ws/src/burger_war_dev
 pip install -r requirements.txt
+pip install -r requirements.txt
 
-pip3 install -U tqdm # いるかも
-pip3 install oputuna # いるかも 
+pip3 install optuna
+pip3 install -U tqdm
 ```
 
 ## 実行
