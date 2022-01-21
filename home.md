@@ -23,7 +23,8 @@ sudo apt-get install -y ros-melodic-costmap-converter
 sudo apt-get install -y ros-melodic-mbf-costmap-core
 sudo apt install -y ros-melodic-teb-local-planner
 sudo apt install -y libarmadillo-dev libarmadillo8  # necessary to install obstacle_detector
-sudo apt-get install -y wget
+sudo apt install -y wget
+sudo apt install -y xdotool curl wmctrl
 
 # obstacle detectorの取得
 cd ~/catkin_ws/src
